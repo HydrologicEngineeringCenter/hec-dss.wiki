@@ -10,7 +10,14 @@ All under schema `dss'
 | meta_data | JSON   | Metadata including x, y, z coordinates, units, and data type |
 | data_source|TEXT   | table name or URI to external data|
 
-Te above table can support aliases to the same source data.  For example
+### `alias` 
+
+| Column    | Type   | Description |
+|-----------|--------|-------------|
+| catalog_id| INTEGER| FK to catalog|
+| alias     | TEXT   | alternate 'key'  |
+
+
 
 
 #### `time_series_id`    (table named with id suffix)
