@@ -9,6 +9,8 @@ All under schema `dss'
 | dss_path  | TEXT   | A 'key/uri' to data with six parts delimited by '/' (e.g., "time-series:/A/B/C/D/E/F/") |
 | meta_data | JSON   | Metadata including x, y, z coordinates, units, and data type |
 | data_source|TEXT   | table name or URI to external data|
+| deleted  | boolean | has this data-set been deleted?|
+
 
 ### `alias` 
 
@@ -37,8 +39,6 @@ All under schema `dss'
 #### `text_table_id`  
 | Column     | Type    | Description |
 |------------|---------|-------------|
-| row_id  | INTEGER | Row id in the table (primary key) |
-| column_index | INTEGER | Column number in the table |
-| text       | TEXT    | Cell content |
+| text| JSON    | text table |
 
 
