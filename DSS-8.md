@@ -12,12 +12,16 @@ All under schema `dss'
 | deleted  | boolean | has this data-set been deleted?|
 
 
+note:,  may need to pull out the json, and introduce locations.
+
 ### `alias` 
 
 | Column    | Type   | Description |
 |-----------|--------|-------------|
 | catalog_id| INTEGER| FK to catalog|
 | alias     | TEXT   | alternate 'key'  |
+
+
 
 
 
